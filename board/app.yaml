@@ -1,0 +1,12 @@
+id: songban
+name: SongBan
+name[zh]: 松伴
+version: 0.3.3
+author: SongBan
+icon: icon.png
+desc: Focus companion for PineaCam
+desc[zh]: 学习专注与休息提醒
+exclude:
+  - __pycache__
+  - dist
+  - .gitignore
